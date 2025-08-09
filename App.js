@@ -608,5 +608,5 @@ const styles = StyleSheet.create({
     alertButtonDestructive: { backgroundColor: '#e74c3c' },
     alertButtonText: { color: '#ffffff', fontSize: 16, fontWeight: 'bold' },
     alertButtonTextCancel: { color: '#7f8c8d' },
-    alertButtonTextDestructive: { color: '#ffffff' }
+    alertButtonTextDestructive: { color: '#fff' }
 });
